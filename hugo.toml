@@ -1,0 +1,4 @@
+baseURL = "https://humanfraction.com/"
+languageCode = "es-es"
+title = "Human Fraction"
+theme = "PaperMod"
